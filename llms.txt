@@ -23,6 +23,9 @@
 - [Licensed Co Painters Broomfield for Home Projects](https://local-business-guides.github.io/positive-painting-pros-broomfield/licensed-co-painters-broomfield/): Licensed Co Painters Broomfield: plan a careful home paint update and ask about credentials. Call Positive Painting Pros in Broomfield today.
 - [Trusted Co Painters Broomfield for Your Home](https://local-business-guides.github.io/positive-painting-pros-broomfield/trusted-co-painters-broomfield/): Trusted Co Painters Broomfield can make planning home updates easier with clear communication and careful prep. Call Positive Painting Pros today.
 
+## Newsroom
+- [Broomfield Residents Can Explore Local Painting Options in a New Guide](https://local-business-guides.github.io/positive-painting-pros-broomfield/news/2026-12-08-broomfield-residents-can-explore-local-painting/): Positive Painting Pros has published a guide to Broomfield CO painters, available as a website article, YouTube video, podcast and SoundCloud audio. (2026-12-08)
+
 ## Pages
 - [Broomfield Painters in Colorado](https://local-business-guides.github.io/positive-painting-pros-broomfield/): Get thoughtful prep, clean worksites, and clear communication from a painting team serving Broomfield. Call +1720-788-2442.
 - [About Positive Painting Pros](https://local-business-guides.github.io/positive-painting-pros-broomfield/about/): About Positive Painting Pros, Broomfield.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/positive-painting-pros-broomfield/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/positive-painting-pros-broomfield/news/rss.xml)
 - [Main resource site](https://positive-painting-pros-broomfield.localwebsites.chatgpt.site)
